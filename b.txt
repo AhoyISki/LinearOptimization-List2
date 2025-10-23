@@ -1,0 +1,36 @@
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /usr/lib/python3.13/site-packages/pulp/apis/../solverdir/cbc/linux/i64/cbc /tmp/03c56ef87f7a4e3dac78d3223fc38885-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /tmp/03c56ef87f7a4e3dac78d3223fc38885-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 8 COLUMNS
+At line 21 RHS
+At line 25 BOUNDS
+At line 26 ENDATA
+Problem MODEL has 3 rows, 5 columns and 8 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve thinks problem is unbounded
+Analysis indicates model infeasible or unbounded
+0  Obj 0 Primal inf 6.4830391 (3) Dual inf 4.5888107 (1)
+0  Obj 0 Primal inf 6.4830391 (3) Dual inf 4.9900833e+10 (4)
+3  Obj 1 Dual inf 4.6294441 (2)
+3  Obj 1 Dual inf 4.6294441 (2)
+Dual infeasible - objective value 1
+DualInfeasible objective 1 - 3 iterations time 0.002
+
+Result - Linear relaxation unbounded
+
+Enumerated nodes:           0
+Total iterations:           0
+Time (CPU seconds):         0.00
+Time (Wallclock Seconds):   0.00
+
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Unbounded
+1.0
+x1=0.0, x2=3.0, x3=2.0, x4=0.0

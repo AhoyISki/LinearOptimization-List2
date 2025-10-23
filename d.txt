@@ -1,0 +1,25 @@
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /usr/lib/python3.13/site-packages/pulp/apis/../solverdir/cbc/linux/i64/cbc /tmp/2d84db2d93224a8eb6ac431579b75e17-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /tmp/2d84db2d93224a8eb6ac431579b75e17-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 7 COLUMNS
+At line 14 RHS
+At line 17 BOUNDS
+At line 18 ENDATA
+Problem MODEL has 2 rows, 2 columns and 4 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 2 (0) rows, 2 (0) columns and 4 (0) elements
+0  Obj 0 Primal inf 5.9999999 (1)
+2  Obj 7
+Optimal - objective value 7
+Optimal objective 7 - 2 iterations time 0.002
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Optimal
+7.0
+x1=4.0, x2=1.0
